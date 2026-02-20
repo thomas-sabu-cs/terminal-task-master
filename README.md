@@ -49,5 +49,5 @@ A feature-rich Java command-line task manager with:
 1. **Clone the repo**
 
 ```bash
-git clone https://github.com/<your-username>/terminal-task-master.git
+git clone https://github.com/thomas-sabu-cs/terminal-task-master.git
 cd terminal-task-master
